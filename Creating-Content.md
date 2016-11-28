@@ -2,6 +2,13 @@
 
 To create any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
 
+The following actions are withheld from an anonymous user:
+* Creating an Artist.
+* Creating an Album.
+* Creating a Song.
+* Creating an Instrument.
+* Creating a Home.
+
 ###Create a Home
 
 There are two ways to create a new Home for a musician. You can create it through the musician create page or through the Extras > Places create page. I will cover the latter in this section.
