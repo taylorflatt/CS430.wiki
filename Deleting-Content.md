@@ -2,7 +2,7 @@
 
 To delete any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
 
-The following information is withheld from an anonymous user:
+The following actions are withheld from an anonymous user:
 * Deleting an Artist.
 * Deleting an Album.
 * Deleting a Song.
