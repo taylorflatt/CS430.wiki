@@ -1,6 +1,13 @@
-# Creating Content
+# Updating Content
 
-To create any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
+To update any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
+
+The following actions are withheld from an anonymous user:
+* Updating an Artist.
+* Updating an Album.
+* Updating a Song.
+* Updating an Instrument.
+* Updating a Home.
 
 ###Edit a Home
 
