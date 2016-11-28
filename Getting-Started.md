@@ -1,4 +1,4 @@
-Simply download the project as a zip and import it into Visual Studio 2017 with ASP.NET Core installed or you can clone it.
+Simply download the project as a [ZIP](https://github.com/taylorflatt/CS430/archive/master.zip) and import it into Visual Studio 2017 with ASP.NET Core installed or you can clone it.
 
 **Sample User Account**:
 
