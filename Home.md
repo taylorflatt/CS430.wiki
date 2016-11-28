@@ -1,1 +1,1 @@
-Welcome to the CS430 Project wiki!
+This wiki contains the basic information regarding how to use the Notown website. This project was assigned and completed for CS 430 Database Systems in Fall 2016.
