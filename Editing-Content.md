@@ -2,7 +2,7 @@
 
 To create any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
 
-**Edit a Home**:
+###Edit a Home
 
 1. To edit a home, select Extras and then Places in then toolbar at the top of the webpage.
 
@@ -12,7 +12,7 @@ To create any content, you must be a registered user having supplied the verific
 
 Note: These changes will be reflected in any associated objects. So if a musician lives here, he/she will move to the new address and telephone number!
 
-**Edit an Instrument**:
+###Edit an Instrument
 
 1. To edit an instrument, select Extras and then Instruments in the toolbar at the top of the webpage.
 
@@ -22,7 +22,7 @@ Note: These changes will be reflected in any associated objects. So if a musicia
 
 Note: These changes will be reflected in any associated objects. So if a musician uses this instrument, then he/she will use the updated version as well.
 
-**Edit an Artist**:
+###Edit an Artist
 
 1. To edit an artist, select Artists in the toolbar at the top of the webpage.
 
@@ -30,7 +30,7 @@ Note: These changes will be reflected in any associated objects. So if a musicia
 
 3. Now you can edit the SSN, Name, Home, and Instrument. Note, the last two items must already exist in the database.
 
-**Edit an Album**:
+###Edit an Album
 
 1. To edit an album, select Album in the toolbar at the top of the webpage.
 
@@ -38,7 +38,7 @@ Note: These changes will be reflected in any associated objects. So if a musicia
 
 3. Now you can edit the Name, Speed, Copyright Date, and Musician. Note, the last item must already exist in the database.
 
-**Edit a Song**:
+###Edit a Song
 
 1. To edit a song, select Songs in the toolbar at the top of the webpage.
 
