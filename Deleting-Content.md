@@ -2,6 +2,13 @@
 
 To delete any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
 
+The following information is withheld from an anonymous user:
+* Deleting an Artist.
+* Deleting an Album.
+* Deleting a Song.
+* Deleting an Instrument.
+* Deleting a Home.
+
 ###Delete a Home
 
 1. To delete a home, select Extras and then Places in then toolbar at the top of the webpage.
