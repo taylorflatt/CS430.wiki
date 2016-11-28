@@ -2,7 +2,7 @@
 
 To create any content, you must be a registered user having supplied the verification code cs430@SIUC upon registration.
 
-**Create a Home**:
+###Create a Home
 
 There are two ways to create a new Home for a musician. You can create it through the musician create page or through the Extras > Places create page. I will cover the latter in this section.
 
@@ -12,7 +12,7 @@ There are two ways to create a new Home for a musician. You can create it throug
 
 3. Now you can create an address for this home and a telephone number for it.
 
-**Create an Instrument**:
+###Create an Instrument
 
 1. To create an instrument, select Extras and then Instruments in the toolbar at the top of the webpage.
 
@@ -20,7 +20,7 @@ There are two ways to create a new Home for a musician. You can create it throug
 
 3. Now you can create an instrument with its name and associated musical key.
 
-**Create an Artist**:
+###Create an Artist
 
 1. To create an artist (musician), select Artists in the toolbar at the top of the webpage.
 
@@ -28,7 +28,7 @@ There are two ways to create a new Home for a musician. You can create it throug
 
 3. Now you can create an artist with its SSN and Name. At this point you are also able to create an Address and Instrument along with the artist if you would so choose. Otherwise, you can select any pre-existing home and instrument from the drop downs.
 
-**Create an Album**:
+###Create an Album
 
 1. To create an album, select Albums in the toolbar at the top of the webpage.
 
@@ -36,7 +36,7 @@ There are two ways to create a new Home for a musician. You can create it throug
 
 3. Now you can create an album with its Name, associated Musician, Speed, and Copyright Date.
 
-**Create a Song**:
+###Create a Song
 
 1. To create a song, select Songs in the toolbar at the top of the webpage.
 
